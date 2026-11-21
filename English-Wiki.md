@@ -73,10 +73,10 @@ Each lock has a time limit. When it runs out, that is a mistake, and the timer s
 
 | Lock | Icon | Chests | Time limit | Noise range |
 |:--:|:--:|---|:--:|:--:|
-| 1 | Drizzle | Chest, Chest - Damage / Healing / Utility, Equipment Barrel | 20 s | 200 px |
-| 2 | Rainstorm | Large Chest, Large Chest - Damage / Healing / Utility, Adaptive Chest | 25 s | 300 px |
-| 3 | Monsoon | Gun Chest | 30 s | 400 px |
-| 4 | Eclipse | Legendary Chest | 40 s | 600 px |
+| 1 | Drizzle | Chest, Chest - Damage / Healing / Utility, Equipment Barrel | 20 s | 13 m |
+| 2 | Rainstorm | Large Chest, Large Chest - Damage / Healing / Utility, Adaptive Chest | 25 s | 20 m |
+| 3 | Monsoon | Gun Chest | 30 s | 27 m |
+| 4 | Eclipse | Legendary Chest | 40 s | 40 m |
 
 </details>
 
@@ -91,12 +91,12 @@ Pins bob up and down, each at its own speed. Choose a pin and press when its top
 
 Mistake: pressing while the pin is off the line. From lock 3, a mistake also drops one of the pins you already set.
 
-[GIF: pins.gif. Подпись: Pins. Снять только панель. `lu_game pins`: три штифта ходят вверх-вниз, ставишь их по одному на золотую линию, последний — и «Clean pick!». 3–5 с.]
+![Pins](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/pins.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
 | Pins | 3 | 4 | 5 | 6 |
-| Gold line, px | 7 | 5 | 4 | 3 |
+| Gold line, share of the pin's travel | 19% | 14% | 11% | 8% |
 
 </details>
 
@@ -107,7 +107,7 @@ A marker runs around a circle. Press while it is inside a blue sector to close i
 
 Mistake: pressing outside a sector. From lock 2 the marker turns around after every hit, and at lock 4 it also speeds up.
 
-[GIF: ring.gif. Подпись: Ring. Снять только панель. `lu_game ring` и `lu_diff 2`: на втором уровне метка после каждого попадания разворачивается, так нагляднее. Закрываешь все секторы. 3–5 с.]
+![Ring](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/ring.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
@@ -141,7 +141,7 @@ Hold the key: the pressure rises, faster and faster. Let go while it is in the g
 
 Mistake: letting go outside the zone, or holding until the gauge is full. From lock 3 the zone floats up and down.
 
-[GIF: pressure.gif. Подпись: Pressure. Снять только панель. `lu_game pressure`: держишь Пробел, давление растёт, отпускаешь в зелёной зоне. Все три ступени. 4–6 с.]
+![Pressure](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/pressure.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
@@ -157,7 +157,7 @@ The lock flashes arrows one by one. Repeat them with the direction keys. Each ro
 
 Mistake: a wrong arrow. The lock shows the sequence again and the round starts over.
 
-[GIF: cipher.gif. Подпись: Cipher. Снять только панель. `lu_game cipher`: показ стрелок, затем ты повторяешь их по порядку. Один раунд целиком, от «Watch» до «Round cleared». 5–7 с.]
+![Cipher](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/cipher.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
@@ -174,7 +174,7 @@ Rotate tiles to connect the orange input on the left to the gold exit on the rig
 
 Mistake: the fuse under the board burns out before the circuit is done. Then it lights again.
 
-[GIF: circuit.gif. Подпись: Circuit. Снять только панель. `lu_game circuit`: крутишь плитки, путь от оранжевого входа голубеет, цепь замыкается на золотом выходе раньше, чем догорит фитиль. 5–8 с.]
+![Circuit](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/circuit.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
@@ -190,12 +190,12 @@ Steer the probe to the gold core on the right, through laser walls. The gap in e
 
 Mistake: touching a beam. The probe goes back behind the last wall it passed.
 
-[GIF: probe.gif. Подпись: Probe. Снять только панель. `lu_game probe`: проводишь зонд через стенки к золотому ядру справа. Хорошо, если зонд один раз заденет луч и вернётся за пройденную стенку. 5–8 с.]
+![Probe](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/probe.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
 | Walls | 3 | 4 | 5 | 6 |
-| Gap height, px | 32 | 26 | 21 | 17 |
+| Gap, share of the field's height | 29% | 24% | 19% | 16% |
 
 The gaps also move faster at higher levels.
 
@@ -208,7 +208,7 @@ Fit the blue wave to the orange one: left and right change the frequency, up and
 
 Mistake: pressing when the waves do not match. From lock 3 the target wave slowly drifts, and at lock 4 it also jitters.
 
-[GIF: frequency.gif, та же, что в README.]
+![Frequency](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/frequency.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
@@ -230,7 +230,7 @@ The column on the left shows every symbol that can be in the code. The green mar
 
 Mistake: a wrong code after the free tries run out. From lock 3 a symbol can appear in the code more than once.
 
-[GIF: code.gif. Подпись: Code. Снять только панель. `lu_game code`: две-три попытки, у ячеек появляются золотые и синие рамки, затем верный код. 5–8 с.]
+![Code](https://raw.githubusercontent.com/wiki/GreenAlen22/rorr-LocksUnlocked/media/code.gif)
 
 | | 1 | 2 | 3 | 4 |
 |---|:--:|:--:|:--:|:--:|
